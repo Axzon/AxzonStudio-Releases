@@ -31,8 +31,8 @@ You can also [browse the folder on GitHub](https://github.com/Axzon/AxzonStudio-
 
 | Version | Download | Browse |
 | --- | --- | --- |
-| Version 06262024 | [⬇ Download](https://download-directory.github.io/?url=https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006262024/AxzonOpusStudioExe&filename=AxzonStudio-06262024) | [View on GitHub](https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006262024/AxzonOpusStudioExe) |
-| Version 06142024 | [⬇ Download](https://download-directory.github.io/?url=https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006142024/AxzonOpusStudioExe&filename=AxzonStudio-06142024) | [View on GitHub](https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006142024/AxzonOpusStudioExe) |
+| Version 06262024 | [⬇ Download](https://download-directory.github.io/?url=https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006262024&filename=AxzonStudio-06262024) | [View on GitHub](https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006262024) |
+| Version 06142024 | [⬇ Download](https://download-directory.github.io/?url=https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006142024&filename=AxzonStudio-06142024) | [View on GitHub](https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006142024) |
 
 > Download links are powered by [download-directory.github.io](https://download-directory.github.io/), a third-party tool that packs a GitHub folder into a `.zip`. If it is unavailable, use the **Browse** link and download the files from GitHub directly.
 
