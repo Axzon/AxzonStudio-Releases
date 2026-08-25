@@ -16,7 +16,12 @@ You can also open the [Releases page](https://github.com/Axzon/AxzonStudio-Relea
 
 ## Previous versions
 
-Every published version is listed on the **[Releases page](https://github.com/Axzon/AxzonStudio-Releases/releases)**, newest first. Each release has its own `.zip` download.
+| Version | Download |
+| --- | --- |
+| Version 06262024 | [⬇ AxzonStudio.zip](https://github.com/Axzon/AxzonStudio-Releases/releases/download/v06262024/AxzonStudio.zip) |
+| Version 06142024 | [⬇ AxzonStudio.zip](https://github.com/Axzon/AxzonStudio-Releases/releases/download/v06142024/AxzonStudio.zip) |
+
+Every published version is also listed on the [Releases page](https://github.com/Axzon/AxzonStudio-Releases/releases), newest first.
 
 ## Structure
 
