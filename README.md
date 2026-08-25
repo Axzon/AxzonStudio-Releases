@@ -6,35 +6,30 @@ Public releases repository for **AxzonStudio** (formerly Opus-Studio), Axzon's s
 
 This repository contains only the built executables. The source code lives in a separate private repository.
 
+## Getting the latest version
+
+**[⬇ Download AxzonStudio](https://github.com/Axzon/AxzonStudio-Releases/releases/latest/download/AxzonStudio.zip)**
+
+This link always points to the most recent release. Extract the `.zip` anywhere and run `AxzonStudio.exe`.
+
+You can also open the [Releases page](https://github.com/Axzon/AxzonStudio-Releases/releases/latest) to see the release notes and the version number.
+
+## Previous versions
+
+Every published version is listed on the **[Releases page](https://github.com/Axzon/AxzonStudio-Releases/releases)**, newest first. Each release has its own `.zip` download.
+
 ## Structure
 
 ```
 root/
 ├── Latest/                   # Current release
 │   └── Version <MMDDYYYY>/   # e.g. Version 08202026
-├── Archive/                  # Previous releases, kept for reference
+├── Archive/                  # Previous releases
 │   └── Version <MMDDYYYY>/
 └── README.md                 # This file
 ```
 
-The `Latest/` folder always holds the current release, so the download link below never changes. When a new version is published, the previous one moves into `Archive/`.
-
-## Getting the latest version
-
-**[⬇ Download the latest version](https://download-directory.github.io/?url=https://github.com/Axzon/AxzonStudio-Releases/tree/main/Latest&filename=AxzonStudio-Latest)**
-
-The download is a `.zip` containing the current `Version <MMDDYYYY>` folder. Extract it anywhere and run `AxzonStudio.exe`.
-
-You can also [browse the folder on GitHub](https://github.com/Axzon/AxzonStudio-Releases/tree/main/Latest) and download the files individually.
-
-## Previous versions
-
-| Version | Download | Browse |
-| --- | --- | --- |
-| Version 06262024 | [⬇ Download](https://download-directory.github.io/?url=https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006262024&filename=AxzonStudio-06262024) | [View on GitHub](https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006262024) |
-| Version 06142024 | [⬇ Download](https://download-directory.github.io/?url=https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006142024&filename=AxzonStudio-06142024) | [View on GitHub](https://github.com/Axzon/AxzonStudio-Releases/tree/main/Archive/Version%2006142024) |
-
-> Download links are powered by [download-directory.github.io](https://download-directory.github.io/), a third-party tool that packs a GitHub folder into a `.zip`. If it is unavailable, use the **Browse** link and download the files from GitHub directly.
+These folders are here so the files can be browsed directly on GitHub. For downloading, use the release links above.
 
 ## Questions
 
