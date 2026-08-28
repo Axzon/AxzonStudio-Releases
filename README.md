@@ -31,10 +31,17 @@ root/
 │   └── Version <MMDDYYYY>/   # e.g. Version 08202026
 ├── Archive/                  # Previous releases
 │   └── Version <MMDDYYYY>/
+├── LICENSE                   # License terms
 └── README.md                 # This file
 ```
 
 These folders are here so the files can be browsed directly on GitHub. For downloading, use the release links above.
+
+## License
+
+AxzonStudio is proprietary software, licensed and not sold, for internal evaluation use
+only. See [LICENSE](LICENSE) for the full terms. Downloading or using the executables in
+this repository means you accept them.
 
 ## Questions
 
